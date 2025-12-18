@@ -28,7 +28,7 @@ To run this project locally, follow these steps:
 
 ```bash
 # Clone the repository
-git clone 
+git clone https://github.com/princekumar-dev74/miss-you.git
 
 # Navigate into the folder
 cd miss-you
